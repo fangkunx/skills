@@ -1,7 +1,7 @@
 {
   "name": "anthropics",
-  "description": "Anthropic official Claude Code skills — document processing and developer tools",
+  "description": "Anthropic official Claude Code skills — document processing, design, testing and developer tools",
   "author": { "name": "Anthropic" },
-  "license": "Proprietary",
-  "keywords": ["anthropic", "official", "pdf", "docx", "xlsx", "mcp", "skill-creator"]
+  "license": "Apache-2.0",
+  "keywords": ["anthropic", "official", "pdf", "docx", "xlsx", "pptx", "mcp", "skill-creator", "frontend-design", "webapp-testing"]
 }
