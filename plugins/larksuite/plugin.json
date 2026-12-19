@@ -1,0 +1,9 @@
+{
+  "name": "larksuite",
+  "description": "飞书/Lark 云文档操作 Skills — 读取、创建、编辑文档，插入或下载图片附件，操作思维笔记、画板等",
+  "author": { "name": "larksuite" },
+  "license": "MIT",
+  "keywords": ["lark", "feishu", "飞书", "document", "docx", "wiki", "mindnote", "whiteboard", "lark-cli"],
+  "category": "workflow",
+  "homepage": "https://github.com/larksuite/cli"
+}
