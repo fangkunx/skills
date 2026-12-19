@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiniMax H3 文武导演"
+  short_description: "将画面、参考图或九宫格编译为1–15秒H3文武提示词"
+  default_prompt: "Use $minimax-h3-director to turn my scene idea or storyboard into a production-ready MiniMax H3 prompt."
